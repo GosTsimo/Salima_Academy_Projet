@@ -1,0 +1,50 @@
+// Enregistrements MP3 pré-générés (en-GB + en-US), livrés dans public/audio/.
+// Les chemins sont relatifs à la base de déploiement (import.meta.env.BASE_URL,
+// "./" par défaut dans vite.config.ts) : ils fonctionnent donc à la racine
+// d'un domaine (Vercel) comme dans un sous-dossier (GitHub Pages projet).
+function audioUrl(file: string): string {
+  return `${import.meta.env.BASE_URL}audio/${file}`;
+}
+
+export const AUDIO_FILES: Record<string, string> = {
+  "a1-dictation-en-GB": audioUrl("a1-dictation-en-GB.mp3"),
+  "a1-dictation-en-US": audioUrl("a1-dictation-en-US.mp3"),
+  "a1-listening-en-GB": audioUrl("a1-listening-en-GB.mp3"),
+  "a1-listening-en-US": audioUrl("a1-listening-en-US.mp3"),
+  "a1-reading-en-GB": audioUrl("a1-reading-en-GB.mp3"),
+  "a1-reading-en-US": audioUrl("a1-reading-en-US.mp3"),
+  "a1-speaking-en-GB": audioUrl("a1-speaking-en-GB.mp3"),
+  "a1-speaking-en-US": audioUrl("a1-speaking-en-US.mp3"),
+  "a2-dictation-en-GB": audioUrl("a2-dictation-en-GB.mp3"),
+  "a2-dictation-en-US": audioUrl("a2-dictation-en-US.mp3"),
+  "a2-listening-en-GB": audioUrl("a2-listening-en-GB.mp3"),
+  "a2-listening-en-US": audioUrl("a2-listening-en-US.mp3"),
+  "a2-reading-en-GB": audioUrl("a2-reading-en-GB.mp3"),
+  "a2-reading-en-US": audioUrl("a2-reading-en-US.mp3"),
+  "a2-speaking-en-GB": audioUrl("a2-speaking-en-GB.mp3"),
+  "a2-speaking-en-US": audioUrl("a2-speaking-en-US.mp3"),
+  "b1-dictation-en-GB": audioUrl("b1-dictation-en-GB.mp3"),
+  "b1-dictation-en-US": audioUrl("b1-dictation-en-US.mp3"),
+  "b1-listening-en-GB": audioUrl("b1-listening-en-GB.mp3"),
+  "b1-listening-en-US": audioUrl("b1-listening-en-US.mp3"),
+  "b1-reading-en-GB": audioUrl("b1-reading-en-GB.mp3"),
+  "b1-reading-en-US": audioUrl("b1-reading-en-US.mp3"),
+  "b1-speaking-en-GB": audioUrl("b1-speaking-en-GB.mp3"),
+  "b1-speaking-en-US": audioUrl("b1-speaking-en-US.mp3"),
+  "b2-dictation-en-GB": audioUrl("b2-dictation-en-GB.mp3"),
+  "b2-dictation-en-US": audioUrl("b2-dictation-en-US.mp3"),
+  "b2-listening-en-GB": audioUrl("b2-listening-en-GB.mp3"),
+  "b2-listening-en-US": audioUrl("b2-listening-en-US.mp3"),
+  "b2-reading-en-GB": audioUrl("b2-reading-en-GB.mp3"),
+  "b2-reading-en-US": audioUrl("b2-reading-en-US.mp3"),
+  "b2-speaking-en-GB": audioUrl("b2-speaking-en-GB.mp3"),
+  "b2-speaking-en-US": audioUrl("b2-speaking-en-US.mp3"),
+  "c1-dictation-en-GB": audioUrl("c1-dictation-en-GB.mp3"),
+  "c1-dictation-en-US": audioUrl("c1-dictation-en-US.mp3"),
+  "c1-listening-en-GB": audioUrl("c1-listening-en-GB.mp3"),
+  "c1-listening-en-US": audioUrl("c1-listening-en-US.mp3"),
+  "c1-reading-en-GB": audioUrl("c1-reading-en-GB.mp3"),
+  "c1-reading-en-US": audioUrl("c1-reading-en-US.mp3"),
+  "c1-speaking-en-GB": audioUrl("c1-speaking-en-GB.mp3"),
+  "c1-speaking-en-US": audioUrl("c1-speaking-en-US.mp3"),
+};

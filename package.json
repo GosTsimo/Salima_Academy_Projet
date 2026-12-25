@@ -1,0 +1,27 @@
+{
+  "name": "salima-academy",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Salima Academy — Your ILES Learning Journey. Plateforme interactive d'apprentissage de l'anglais A1→C1 (React + TypeScript + Vite + Tailwind CSS).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "0.469.0",
+    "react": "19.2.5",
+    "react-dom": "19.2.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.13",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "4.4.1",
+    "tailwindcss": "4.1.13",
+    "typescript": "5.6.3",
+    "vite": "6.3.5"
+  }
+}
