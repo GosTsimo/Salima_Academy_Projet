@@ -45,6 +45,7 @@ import {
   Upload,
   X,
 } from "lucide-react";
+import { Analytics } from "@vercel/analytics/react";
 import {
   ALL_WORDS,
   LEVELS,
@@ -3175,6 +3176,7 @@ function SettingsScreen({ ctx }: { ctx: Ctx }) {
           </div>
         )}
       </section>
+      <Analytics />
     </div>
   );
 }
