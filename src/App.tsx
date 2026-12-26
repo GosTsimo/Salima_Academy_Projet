@@ -6,6 +6,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import {
   Award,
   BookOpen,
@@ -3175,6 +3176,7 @@ function SettingsScreen({ ctx }: { ctx: Ctx }) {
           </div>
         )}
       </section>
+      <Analytics />
     </div>
   );
 }
